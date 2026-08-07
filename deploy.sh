@@ -17,6 +17,6 @@ git add -A
 git commit -m "deploy: update github pages"
 
 # 强制推送到gh‑pages分支，注意替换你的仓库ssh地址
-git push -f git@github.com:snowycn324/xpage-for-chrome.git master:gh-pages
+git push -f git@github.com:snowycn324/xpage-chrome.git master:gh-pages
 
 cd -
